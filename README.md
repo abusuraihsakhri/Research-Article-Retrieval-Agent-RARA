@@ -327,4 +327,4 @@ The tests cover DOI normalization, database strategy persistence, input loading,
 
 ## License
 
-Choose and add a license before public distribution. Until then, treat this repository as unlicensed source code.
+This project is licensed under the [MIT License](LICENSE).
