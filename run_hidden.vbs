@@ -8,7 +8,7 @@ If Not fso.FileExists(pythonExe) Then
   pythonExe = root & "\.venv\Scripts\python.exe"
 End If
 If Not fso.FileExists(pythonExe) Then
-  MsgBox "Python environment not found. Run install.bat first.", 48, "Paper Retrieval Agent"
+  MsgBox "Python environment not found. Run install.bat first.", 48, "Research Article Retrieval Agent (RARA)"
   WScript.Quit 1
 End If
 command = """" & pythonExe & """ -m app.gui"

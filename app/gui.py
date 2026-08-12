@@ -13,7 +13,7 @@ class RetrievalApp(tk.Tk):
 
     def __init__(self):
         super().__init__()
-        self.title("RARA — Research Article Retrieval Agent")
+        self.title("Research Article Retrieval Agent (RARA)")
         self.geometry("1060x700")
         self.minsize(900, 600)
         self._style()

@@ -1,10 +1,8 @@
-# RARA — Research Article Retrieval Agent
-
-Repository: `paper-retrieval-agent`
+# Research Article Retrieval Agent (RARA)
 
 RARA is a local-first research article retrieval agent. It accepts a DOI, TXT file, or CSV file; discovers article metadata and access routes; retrieves an available PDF through an approved direct or authenticated browser session; records the result; and continuously improves its retrieval strategy based on observed outcomes.
 
-The project name is **Paper Retrieval Agent** and the short name is **RARA**: **Research Article Retrieval Agent**.
+The official project and brand name is **Research Article Retrieval Agent (RARA)**.
 
 ## What RARA does
 
