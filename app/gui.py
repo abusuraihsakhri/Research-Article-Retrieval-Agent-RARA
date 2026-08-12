@@ -13,7 +13,7 @@ class RetrievalApp(tk.Tk):
 
     def __init__(self):
         super().__init__()
-        self.title("Paper Retrieval Agent")
+        self.title("RARA — Research Article Retrieval Agent")
         self.geometry("1060x700")
         self.minsize(900, 600)
         self._style()
@@ -38,7 +38,7 @@ class RetrievalApp(tk.Tk):
     def _build(self):
         root = ttk.Frame(self, style="App.TFrame", padding=24)
         root.pack(fill="both", expand=True)
-        ttk.Label(root, text="Paper Retrieval Agent", style="Title.TLabel").pack(anchor="w")
+        ttk.Label(root, text="RARA", style="Title.TLabel").pack(anchor="w")
         ttk.Label(root, text="Research retrieval workspace · persistent access · adaptive strategy learning", style="Sub.TLabel").pack(anchor="w", pady=(2, 20))
 
         cards = ttk.Frame(root, style="App.TFrame")
