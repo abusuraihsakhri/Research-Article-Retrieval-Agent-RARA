@@ -1,4 +1,4 @@
-# Scholarly Retrieval Agent
+# Paper Retrieval Agent
 
 A local-first research article retrieval tool for DOI-based workflows.
 
