@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/agent.db
+data/browser_profile/
+data/papers/
+data/logs/
+data/input/*.csv
+data/input/*.txt
+!data/input/dois.example.txt
+Output/
+.DS_Store
+Thumbs.db
+*.log
+.pytest_cache/
