@@ -328,3 +328,7 @@ The tests cover DOI normalization, database strategy persistence, input loading,
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Citation
+
+Sakhri, A. S. (2026). *Research Article Retrieval Agent (RARA)* (version 674d22f7df06) [Computer software]. Zenodo. [10.5281/zenodo.24566300](https://doi.org/10.5281/zenodo.24566300).
